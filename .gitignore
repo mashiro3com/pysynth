@@ -1,0 +1,6 @@
+env/*
+dist/*
+__pycache__/*
+build/*
+main.py
+device.py
